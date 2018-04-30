@@ -10,6 +10,7 @@ The angle will be drawn in the background to help build the concept in (the othe
 
 ## To do
 * Animations
+  * currently there are no animations but we would like to see tux move from planet to planet
 * Starfield background
 * Increase the difficulty as the game progresses
   * Start with fewer angles, increase variation over time
